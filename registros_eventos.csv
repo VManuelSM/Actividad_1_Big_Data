@@ -1,0 +1,6 @@
+id_evento,fecha,categoria,descripcion
+1,2026-01-10,ERROR,Falla en autenticación de usuario
+2,2026-01-10,WARNING,Respuesta lenta del servidor
+3,2026-01-11,INFO,Sistema iniciado correctamente
+4,2026-01-11,ERROR,Formulario no enviado
+5,2026-01-12,INFO,Ajustes aplicados al sistema
